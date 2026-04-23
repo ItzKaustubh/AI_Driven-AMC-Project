@@ -44,7 +44,7 @@ The model was tested across a dynamic wireless channel, adjusting the Signal-to-
 
 The deep layers successfully isolated the core carrier mathematics entirely independent of the surrounding Gaussian noise floor.
 
-> **[Upload your Accuracy vs SNR Curve line graph here: `![SNR Curve](link_to_image)`]**
+<img width="800" height="500" alt="Figure_5" src="https://github.com/user-attachments/assets/f39d2f43-164f-48b8-b678-2b793b635fc6" />
 
 ---
 
