@@ -24,14 +24,15 @@ During initial training runs, the model's accuracy hard-capped at exactly **~66.
 **The Diagnosis:**
 Upon analyzing the synthetic dataset math, I discovered a "data collision." When the randomized binary input was `1`, the default formulas for ASK, FSK, and PSK generated the exact same baseline carrier wave ($1.0 \times \sin(2\pi \times 10 \times t)$). For 50% of the dataset, the classes were physically identical, capping the AI's maximum mathematical probability of success at 50% + (1/3 of 50%) = 66.6%.
 
-> **[Upload your 66% Buggy Confusion Matrix here: `![Initial Buggy Matrix](link_to_image)`]**
+<img width="600" height="600" alt="Figure_3" src="https://github.com/user-attachments/assets/2f5fe33a-9f8c-40b6-b65a-99cc9713c6e7" />
 
 **The Engineering Fix:**
 I re-engineered the `signal_generator.py` script to ensure absolute mathematical distinction across all states. For example, FSK was expanded to shift between 20Hz and 30Hz, while ASK utilized 0.5 and 1.5 amplitude multipliers. 
 
 After retraining the CNN on the corrected physics, the model successfully bypassed the collision and learned the distinct features, resulting in perfect classification.
 
-> **[Upload your 100% Perfect Confusion Matrix here: `![Optimized Matrix](link_to_image)`]**
+<img width="600" height="600" alt="Figure_6" src="https://github.com/user-attachments/assets/2ec9e69b-d0c2-41ed-8f03-473eb316d651" />
+
 
 ---
 
